@@ -1,0 +1,22 @@
+{
+    "version": "1.0.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gitscrum-core/cli/releases/download/v1.0.0/gitscrum_1.0.0_windows_amd64.zip",
+            "bin": [
+                "gitscrum.exe"
+            ],
+            "hash": "3523b4bbf7e8178718f2d213d82e0c7c26985220bff15dd746392cc7efc0f0d2"
+        },
+        "arm64": {
+            "url": "https://github.com/gitscrum-core/cli/releases/download/v1.0.0/gitscrum_1.0.0_windows_arm64.zip",
+            "bin": [
+                "gitscrum.exe"
+            ],
+            "hash": "5e64a692ffad00afb722727064cfb0c9b7f3c4ea2665afd8a25191eef55a3ef2"
+        }
+    },
+    "homepage": "https://gitscrum.com",
+    "license": "MIT",
+    "description": "GitScrum CLI - Project Management from your terminal"
+}
