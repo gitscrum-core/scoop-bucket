@@ -1,19 +1,19 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gitscrum-core/cli/releases/download/v1.0.0/gitscrum_1.0.0_windows_amd64.zip",
+            "url": "https://github.com/gitscrum-core/cli/releases/download/v1.0.1/gitscrum_1.0.1_windows_amd64.zip",
             "bin": [
                 "gitscrum.exe"
             ],
-            "hash": "3523b4bbf7e8178718f2d213d82e0c7c26985220bff15dd746392cc7efc0f0d2"
+            "hash": "30a592b8cb19567b42cb83bcfcb59b306bc2b04a7c0e9a64a2e6355b9694fc30"
         },
         "arm64": {
-            "url": "https://github.com/gitscrum-core/cli/releases/download/v1.0.0/gitscrum_1.0.0_windows_arm64.zip",
+            "url": "https://github.com/gitscrum-core/cli/releases/download/v1.0.1/gitscrum_1.0.1_windows_arm64.zip",
             "bin": [
                 "gitscrum.exe"
             ],
-            "hash": "5e64a692ffad00afb722727064cfb0c9b7f3c4ea2665afd8a25191eef55a3ef2"
+            "hash": "bcb26bca6444c755ccf9d7c904fbf9f959228ffc6a89ec2b8b3261621c746998"
         }
     },
     "homepage": "https://gitscrum.com",
